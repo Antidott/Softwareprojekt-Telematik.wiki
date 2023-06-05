@@ -6,11 +6,16 @@ Elena:
 - Add (untested) support for X300 target analogous to FE310: https://github.com/Antidott/Softwareprojekt-Telematik/issues/4#issuecomment-1575650941
 - Test & add instructions for building multizone-fpga bitstream on Arch: [d857e79b0c54fcc08f0677b499a1d2bb87dd3b12](https://github.com/Antidott/Softwareprojekt-Telematik/commit/d857e79b0c54fcc08f0677b499a1d2bb87dd3b12)
 
+Christian:
+- Test & add instructions for building mutizone-fpgs bitstream on Win. Not finish, because of the issue with WSL.
+
 ## Week 15.05.-21.05.
 
 Elena: 
 - Test & add instructions for building multizone-sdk bitstream on Arch: [5e0304a32d33476f8c452bc79e4b5485251a7bb8](https://github.com/Antidott/Softwareprojekt-Telematik/commit/5e0304a32d33476f8c452bc79e4b5485251a7bb8)
 
+Christian:
+- Finish Test & add instructions for building mutizone-fpgs bitstream on Win: [678ccfd770488997cded5df1c5aea5c73ccaf7f2](https://github.com/Antidott/Softwareprojekt-Telematik/commit/678ccfd770488997cded5df1c5aea5c73ccaf7f2)
 
 ## Week 22.05.-28.05.
 
@@ -19,9 +24,14 @@ Elena:
   - Research setup with Olimex JTAG debugger
   - Not successful yet due to some issues with my setup: https://github.com/Antidott/Softwareprojekt-Telematik/issues/2#issuecomment-1575652710
 
+Christian:
+- Try to flash multizone-sdk firmware to hardware
+  - Not successful yet due to some issues with JTAG- connectivity: https://github.com/Antidott/Softwareprojekt-Telematik/issues/3#issuecomment-1576677285
 
 ## Week 29.05.-04.06.
 
 Elena:
 - Implement`attest_nonce`: https://github.com/Antidott/Softwareprojekt-Telematik/issues/6#issuecomment-1575690773
 
+Christian:
+- Try to implement a „get“-function for the SP, that calculate the key of the SP and return it. 
