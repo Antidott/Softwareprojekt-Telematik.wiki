@@ -34,4 +34,4 @@ Elena:
 - Implement`attest_nonce`: https://github.com/Antidott/Softwareprojekt-Telematik/issues/6#issuecomment-1575690773
 
 Christian:
-- Try to implement a „get“-function for the SP, that calculate the key of the SP and return it. 
+- Try to implement a „get“-function for the SP, that calculate the key of the SP and return/print it. 
