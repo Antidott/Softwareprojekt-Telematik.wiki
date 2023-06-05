@@ -9,6 +9,9 @@ Elena:
 Christian:
 - Test & add instructions for building mutizone-fpgs bitstream on Win. Not finish, because of the issue with WSL.
 
+Justin:
+-
+
 ## Week 15.05.-21.05.
 
 Elena: 
@@ -16,6 +19,9 @@ Elena:
 
 Christian:
 - Finish Test & add instructions for building mutizone-fpgs bitstream on Win, by change to a VM: [678ccfd770488997cded5df1c5aea5c73ccaf7f2](https://github.com/Antidott/Softwareprojekt-Telematik/commit/678ccfd770488997cded5df1c5aea5c73ccaf7f2)
+
+Justin:
+-
 
 ## Week 22.05.-28.05.
 
@@ -28,6 +34,9 @@ Christian:
 - Try to flash multizone-sdk firmware to hardware
   - Not successful yet due to some issues with JTAG- connectivity: https://github.com/Antidott/Softwareprojekt-Telematik/issues/3#issuecomment-1576677285
 
+Justin:
+-
+
 ## Week 29.05.-04.06.
 
 Elena:
@@ -35,3 +44,17 @@ Elena:
 
 Christian:
 - Try to implement a „get“-function for the SP, that calculate the key of the SP and return/print it. 
+
+Justin:
+-
+
+## Week 05.06.-11.06.
+
+Elena:
+-
+
+Christian:
+-
+
+Justin:
+-
