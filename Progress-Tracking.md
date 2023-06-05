@@ -15,7 +15,7 @@ Elena:
 - Test & add instructions for building multizone-sdk bitstream on Arch: [5e0304a32d33476f8c452bc79e4b5485251a7bb8](https://github.com/Antidott/Softwareprojekt-Telematik/commit/5e0304a32d33476f8c452bc79e4b5485251a7bb8)
 
 Christian:
-- Finish Test & add instructions for building mutizone-fpgs bitstream on Win: [678ccfd770488997cded5df1c5aea5c73ccaf7f2](https://github.com/Antidott/Softwareprojekt-Telematik/commit/678ccfd770488997cded5df1c5aea5c73ccaf7f2)
+- Finish Test & add instructions for building mutizone-fpgs bitstream on Win, by change to a VM: [678ccfd770488997cded5df1c5aea5c73ccaf7f2](https://github.com/Antidott/Softwareprojekt-Telematik/commit/678ccfd770488997cded5df1c5aea5c73ccaf7f2)
 
 ## Week 22.05.-28.05.
 
