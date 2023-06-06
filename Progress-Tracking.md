@@ -10,7 +10,8 @@ Christian:
 - Test & add instructions for building mutizone-fpgs bitstream on Win. Not finish, because of the issue with WSL.
 
 Justin:
--
+- Research about MultiZone. 
+- Test & add instructions for building mutizone-fpgs bitstream on Windows with MSYS and MinGW.
 
 ## Week 15.05.-21.05.
 
@@ -21,7 +22,7 @@ Christian:
 - Finish Test & add instructions for building mutizone-fpgs bitstream on Win, by change to a VM: [678ccfd770488997cded5df1c5aea5c73ccaf7f2](https://github.com/Antidott/Softwareprojekt-Telematik/commit/678ccfd770488997cded5df1c5aea5c73ccaf7f2)
 
 Justin:
--
+- Test & add instructions for building mutizone-fpgs bitstream on Windows with WSL and VirtualBox. 
 
 ## Week 22.05.-28.05.
 
@@ -35,7 +36,8 @@ Christian:
   - Not successful yet due to some issues with JTAG- connectivity: https://github.com/Antidott/Softwareprojekt-Telematik/issues/3#issuecomment-1576677285
 
 Justin:
--
+- Research on Sancus, especially their key management
+- Read into BA thesis concepts and code base
 
 ## Week 29.05.-04.06.
 
@@ -46,7 +48,8 @@ Christian:
 - Try to implement a „get“-function for the SP, that calculate the key of the SP and return/print it. 
 
 Justin:
--
+- Work on Issue: https://github.com/Antidott/Softwareprojekt-Telematik/issues/5
+  - added new code for message handlers and general update procedure
 
 ## Week 05.06.-11.06.
 
