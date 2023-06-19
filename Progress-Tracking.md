@@ -42,7 +42,7 @@ Justin:
 ## Week 29.05.-04.06.
 
 Elena:
-- Implement`attest_nonce`: https://github.com/Antidott/Softwareprojekt-Telematik/issues/6#issuecomment-1575690773
+- Implement `attest_nonce`: https://github.com/Antidott/Softwareprojekt-Telematik/issues/6#issuecomment-1575690773
 
 Christian:
 - Try to implement a „get“-function for the SP, that calculate the key of the SP and return/print it. 
@@ -54,10 +54,22 @@ Justin:
 ## Week 05.06.-11.06.
 
 Elena:
--
+- Midterm presentation, some more trying to debug why flashing the multizone-sdk does not work in our setup.
 
 Christian:
--
+- 
 
 Justin:
--
+- 
+
+## Week 12.06.-18.06.
+
+Elena:
+- Look into merging the fpga bitstream and sdk firmware into one .msc file: https://github.com/Antidott/Softwareprojekt-Telematik/issues/8#issue-1752242697
+  - Unfortunately not successful
+
+
+## Week 19.06.-18.06.
+
+Elena:
+- Figured out why flashing with the debugger didn't work. Turns out we had the pinouts wrong, see https://github.com/Antidott/Softwareprojekt-Telematik/issues/8#issuecomment-1597381736.
