@@ -73,7 +73,7 @@ Elena:
 
 Elena:
 - Figured out why flashing with the debugger didn't work. Turns out we had the pinouts wrong, see https://github.com/Antidott/Softwareprojekt-Telematik/issues/8#issuecomment-1597381736.
-- WIP Running and updating a whole application binary in Zone 4
+- WIP Running and updating a whole application binary in Zone 4, based on the work from Justin
   - Move message handling to irq ( -> `msi_handler`)
   - New command `run` that set PC to beginning of shared buffer, where the user application resides
   - Updating now overwrites the shared buffer and then runs an `idle` function  
