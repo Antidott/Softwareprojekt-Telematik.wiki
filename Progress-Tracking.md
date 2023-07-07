@@ -89,4 +89,5 @@ Elena: -
 
 Elena:
 - https://github.com/Antidott/Softwareprojekt-Telematik/issues/9
+- Try fixing `attest_nonce` command
 
