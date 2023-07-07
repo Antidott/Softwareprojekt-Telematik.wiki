@@ -78,3 +78,15 @@ Elena:
   - New command `run` that set PC to beginning of shared buffer, where the user application resides
   - Updating now overwrites the shared buffer and then runs an `idle` function  
   -> Update flow now would be `update` -> `attest` -> `run`
+
+
+## Week 26.06.-02.07.
+
+Elena: -
+
+
+## Week 03.07.-09.07.
+
+Elena:
+- https://github.com/Antidott/Softwareprojekt-Telematik/issues/9
+
