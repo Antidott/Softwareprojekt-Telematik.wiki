@@ -82,7 +82,8 @@ Elena:
 
 ## Week 26.06.-02.07.
 
-Elena: -
+Elena: 
+- Briefly tried out simulating a supported board with Renode because I had issues with the actual hardware. Not successful (and eventually the hardware worked in my setup; the microusb cable that I was using was broken), but the idea and WIP description was documented in 7918ca35cbd74c60e56af5d76b25df3c590f6027.
 
 
 ## Week 03.07.-09.07.
