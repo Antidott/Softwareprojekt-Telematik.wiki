@@ -84,7 +84,7 @@ Elena:
 Christian:
 - Implement `cmd-handler` for `get_sp_key` and `attest_nonce`: https://github.com/Antidott/Softwareprojekt-Telematik/issues/7
 - Building Multizone-sdk with our changes. 
- - Errors occurred by building, because of `get_sp_key`.
+  - Errors occurred by building, because of `get_sp_key`.
 
 ## Week 26.06.-02.07.
 
