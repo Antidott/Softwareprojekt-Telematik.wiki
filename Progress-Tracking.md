@@ -57,7 +57,7 @@ Elena:
 - Midterm presentation, some more trying to debug why flashing the multizone-sdk does not work in our setup.
 
 Christian:
-- 
+- Implement `get_sp_key`: https://github.com/Antidott/Softwareprojekt-Telematik/issues/7
 
 Justin:
 - 
@@ -68,6 +68,8 @@ Elena:
 - Look into merging the fpga bitstream and sdk firmware into one .msc file: https://github.com/Antidott/Softwareprojekt-Telematik/issues/8#issue-1752242697
   - Unfortunately not successful
 
+Christian:
+- Implement and fixing Secure Software Updates with Justin 
 
 ## Week 19.06.-25.06.
 
@@ -79,11 +81,21 @@ Elena:
   - Updating now overwrites the shared buffer and then runs an `idle` function  
   -> Update flow now would be `update` -> `attest` -> `run`
 
+Christian:
+- Implement `cmd-handler` for `get_sp_key` and `attest_nonce`: https://github.com/Antidott/Softwareprojekt-Telematik/issues/7
+- Building Multizone-sdk with our changes. 
+ - Errors occurred by building, because of `get_sp_key`.
 
 ## Week 26.06.-02.07.
 
 Elena: 
 - Briefly tried out simulating a supported board with Renode because I had issues with the actual hardware. Not successful (and eventually the hardware worked in my setup; the microusb cable that I was using was broken), but the idea and WIP description was documented in [7918ca35cbd74c60e56af5d76b25df3c590f6027](https://github.com/Antidott/Softwareprojekt-Telematik/commit/7918ca35cbd74c60e56af5d76b25df3c590f6027).
+
+Christian:
+- Fixed errors that occured with building the Multizone-sdk with our changes: https://github.com/Antidott/Softwareprojekt-Telematik/issues/7
+- Flashing successfuly Multizone-sdk with our changes and without the changes on the board.
+- Testing of the commands occured in an error for Multizone-sdk with and without our changes, because of the memory configuration 
+ - Error fixed by adjusting the `linker.Ids` with the memory confuguration for every Zone: https://github.com/Antidott/Softwareprojekt-Telematik/issues/4
 
 
 ## Week 03.07.-09.07.
@@ -92,3 +104,7 @@ Elena:
 - https://github.com/Antidott/Softwareprojekt-Telematik/issues/9
 - Try fixing `attest_nonce` command
 
+Christian:
+- Testing of the commands occured in an error for Multizone-sdk with our changes. 
+ - Try fixing `get_sp_key` command, because the displaying of the key is changing by second run.
+  - Unfortunately not successful
