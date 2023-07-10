@@ -95,7 +95,7 @@ Christian:
 - Fixed errors that occured with building the Multizone-sdk with our changes: https://github.com/Antidott/Softwareprojekt-Telematik/issues/7
 - Flashing successfuly Multizone-sdk with our changes and without the changes on the board.
 - Testing of the commands occured in an error for Multizone-sdk with and without our changes, because of the memory configuration 
- - Error fixed by adjusting the `linker.Ids` with the memory confuguration for every Zone: https://github.com/Antidott/Softwareprojekt-Telematik/issues/4
+  - Error fixed by adjusting the `linker.Ids` with the memory confuguration for every Zone: https://github.com/Antidott/Softwareprojekt-Telematik/issues/4
 
 
 ## Week 03.07.-09.07.
@@ -106,5 +106,5 @@ Elena:
 
 Christian:
 - Testing of the commands occured in an error, which displaying the `sp_key` wrong when running the `get_sp_key` command, for Multizone-sdk with our changes 
- - Try fixing `get_sp_key` command, because the displaying of the key is changing by second run.
-  - Unfortunately not successful
+  - Try fixing `get_sp_key` command, because the displaying of the key is changing by second run.
+    - Unfortunately not successful
