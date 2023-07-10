@@ -105,6 +105,6 @@ Elena:
 - Try fixing `attest_nonce` command
 
 Christian:
-- Testing of the commands occured in an error, which displaying the `sp_key` wrong wehn running the `get_sp_key` command, for Multizone-sdk with our changes 
+- Testing of the commands occured in an error, which displaying the `sp_key` wrong when running the `get_sp_key` command, for Multizone-sdk with our changes 
  - Try fixing `get_sp_key` command, because the displaying of the key is changing by second run.
   - Unfortunately not successful
