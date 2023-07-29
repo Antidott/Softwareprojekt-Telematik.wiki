@@ -48,7 +48,7 @@ Christian:
 - Try to implement a „get“-function for the SP, that calculate the key of the SP and return/print it. 
 
 Justin:
-- Work on Issue: https://github.com/Antidott/Softwareprojekt-Telematik/issues/5
+- Work on [Issue 5](https://github.com/Antidott/Softwareprojekt-Telematik/issues/5)
   - added new code for message handlers and general update procedure
 
 ## Week 05.06.-11.06.
@@ -60,7 +60,7 @@ Christian:
 - Implement `get_sp_key`: https://github.com/Antidott/Softwareprojekt-Telematik/issues/7
 
 Justin:
-- 
+- work on presentation
 
 ## Week 12.06.-18.06.
 
@@ -70,6 +70,11 @@ Elena:
 
 Christian:
 - Implement and fixing Secure Software Updates with Justin 
+
+Justin:
+- working on update functionality
+-- change current update process in a way that uses MultiZone message interface
+--- added new message handlers in Z1 and Z4 for this
 
 ## Week 19.06.-25.06.
 
@@ -86,6 +91,9 @@ Christian:
 - Building Multizone-sdk with our changes. 
   - Errors occurred by building, because of `get_sp_key`.
 
+Justin:
+- learning about interrupts within the MultiZone framework and start building update procedure around it
+
 ## Week 26.06.-02.07.
 
 Elena: 
@@ -97,6 +105,10 @@ Christian:
 - Testing of the commands occured in an error for Multizone-sdk with and without our changes, because of the memory configuration 
   - Error fixed by adjusting the `linker.Ids` with the memory confuguration for every Zone: https://github.com/Antidott/Softwareprojekt-Telematik/issues/4
 
+Justin:
+- Also fixing memory layout for our zones
+- initializing and flashing new hardware
+- test implementation of update procedure on hardware
 
 ## Week 03.07.-09.07.
 
@@ -108,3 +120,8 @@ Christian:
 - Testing of the commands occured in an error, which displaying the `sp_key` wrong when running the `get_sp_key` command, for Multizone-sdk with our changes 
   - Try fixing `get_sp_key` command, because the displaying of the key is changing by second run.
     - Unfortunately not successful
+
+Justin:
+- trying to fix update procedure
+- trying to flash a binary via minicom (minimal setup based on Anton's latest work, which was ported for our board)[worked]
+- fixed [Issue 10](https://github.com/Antidott/Softwareprojekt-Telematik/issues/10)
